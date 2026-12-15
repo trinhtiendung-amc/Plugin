@@ -1,0 +1,103 @@
+# Brief – Bố trí mặt bằng văn phòng SHAMC, căn 146 m², tầng 12, số 127 Lò Đúc (Hà Nội)
+
+Gói này dùng để chuyển sang một phiên làm việc khác và làm tiếp. Bản vẽ hiện tại khách **chưa hài lòng**. Mục 6 ghi toàn bộ góp ý của khách để không lặp lại lỗi cũ.
+
+## 1. Tài liệu đầu vào (`input/`)
+
+| File | Nội dung |
+|---|---|
+| `mat-bang-tang-12.jpg` | Mặt bằng tầng 12 (bản vẽ CAD chụp lại). Căn thuê là căn **S = 146 M2** ở góc trên bên trái. |
+| `ban-do-huong.jpg` | Ảnh Google Maps tòa Vinafor, khách tự vẽ hướng (B = Bắc, N = Nam, Đ = Đông, T = Tây). |
+| `clip-hien-trang.mov` | Clip quay hiện trạng căn hộ, dài khoảng 60 giây. |
+| `frames/giay-XX.jpg` | Ảnh cắt từ clip tại các giây 1–56. |
+
+## 2. Hiện trạng căn 146 m² (đọc từ bản vẽ và clip)
+
+- **Kích thước thông thủy ước tính: 15,3 m × 9,55 m ≈ 146 m².** Số đo lấy theo tỉ lệ bản vẽ: đoạn ghi 8200 dài khoảng 203 px, tức khoảng 24,7 px/m. **Chưa đo tại chỗ.**
+- **Mặt trên bản vẽ** là mặt dài có cửa sổ. Theo khách, cửa sổ nhìn ra hướng **Đông Nam**, view thoáng (thấy cây xanh và các khối nhà mái ngói đỏ).
+- **Mặt trái** là đầu hồi, cũng có cửa sổ. Hướng này là suy ra, khoảng Đông Bắc.
+- **Mặt phải** là tường lõi (thang bộ, thang máy), không có cửa sổ.
+- **Mặt dưới** là hành lang chung. **Cửa vào là cửa 2 cánh**, cách mép trái khoảng 10,6–12,2 m. WC chung nằm ở lõi giữa tầng.
+- **Cột** (khoảng 600 × 600) theo lưới khoảng 8,1 m:
+  - Trên mặt cửa sổ: tại x ≈ 7,8–8,4 m.
+  - Một cột giữa phòng: tại x ≈ 7,8–8,4 m, y ≈ 7,35–7,95 m (gốc tọa độ là góc trên trái, y tăng dần về phía hành lang).
+  - Các cột góc, và cột tại y ≈ 7,35 m ở mặt đầu hồi và mặt lõi.
+- **Hiện trạng trong clip:** trần thạch cao, đèn panel, sàn gạch bóng màu kem. Đã có một số vách kính cường lực (dán decal mờ) chia phòng: "Phòng SME", "Phòng họp lớn" và vài phòng nhỏ ở góc có cửa sổ. Có thể tận dụng vách nào trùng vị trí.
+
+## 3. Yêu cầu của khách (bản mới nhất)
+
+**Nhân sự: khoảng 20 người**
+
+| Bộ phận | Số người | Yêu cầu chỗ ngồi |
+|---|---|---|
+| Giám đốc | 1 | Phòng riêng |
+| Hành chính | 4 | |
+| Kế toán | 3 | Khu riêng nhưng **không gian mở** (không làm phòng kín). Diện tích vừa đủ, không quá lớn. |
+| Khai thác tài sản | 3–5 | |
+| Bán tài sản | 5 | |
+| Thủ tục | 3 | |
+
+**Không có:** phòng Phó Giám đốc, sảnh lễ tân.
+
+**Phải có:**
+- Phòng Giám đốc có **hệ tủ và kệ trưng bày**.
+- **Tủ riêng cho từng nhân viên** (locker và/hoặc hộc tủ).
+- Phòng họp.
+- **Kho:** đặt **phía trong, sát khu Kế toán**.
+- **Pantry:** làm **không gian mở**, không đóng kín.
+- **Khu tiếp khách:** không làm phòng họp nhỏ kín. Biến thành khu tiếp khách mở, **nối liền với pantry**.
+- Pantry, kho và khu tiếp khách bố trí **cùng phía với Kế toán**.
+- "Đẩy các phòng về giữa". Câu này chưa rõ nghĩa: phương án 3–4 hiểu là gom các phòng kín về tường lõi để phần giữa dành cho cụm bàn. **Nên hỏi lại khách.**
+
+## 4. Phương án hiện tại (phương án 4, trong `phuong-an-4/`)
+
+`index.html` là một trang HTML vẽ mặt bằng bằng SVG theo đơn vị mm, từ dữ liệu khai báo trong script:
+- `rooms`: các phòng và khu.
+- `seg`: tường và vách. Có `1` ở cuối là vách kính.
+- `door`: cửa, gồm bản lề, góc đóng, góc mở và bán kính.
+- `fu`, `dk`, `cluster`: đồ nội thất.
+
+`anh-chup.png` là ảnh chụp trang. `chup-anh.js` là script chụp ảnh bằng Playwright, chạy bằng `node chup-anh.js <đường-dẫn-tuyệt-đối-index.html> out.png`.
+
+Bố trí tóm tắt (gốc tọa độ ở góc trên trái, đơn vị mm):
+
+| Khu | Vị trí x, y, rộng × sâu | Diện tích |
+|---|---|---|
+| P. Giám đốc (sofa, bàn GĐ, tủ hồ sơ + kệ trưng bày 3000 dài sau lưng ghế) | 0, 0, 4200 × 4600 | 19,3 m² |
+| Phòng họp 10 chỗ (vách kính phía khu chung) | 0, 4600, 4200 × 4950 | 20,8 m² |
+| Khu Kế toán mở, 3 bàn 1150 × 600, ngăn bằng tủ thấp 1,1 m | 11300, 0, 4000 × 2900 | 11,6 m² |
+| Kho hồ sơ / server (kín, cửa mở ra lối đi) | 12800, 3000, 2500 × 2200 | 5,5 m² |
+| Pantry + tiếp khách mở (quầy bếp dọc tường lõi, bàn đảo 4 ghế, sofa + 2 ghế bành gần cửa) | 12300, 5200, 3000 × 4350 | 13,1 m² |
+| Khu làm việc chung (phần còn lại) | | ≈ 75,8 m² |
+
+Trong khu làm việc chung có 3 cụm bàn 1400 × 700, mỗi bàn có hộc di động:
+- Cụm 4 × 2 sát cửa sổ: Bán tài sản 5 + Thủ tục 3.
+- Cụm 3 × 2: Khai thác tài sản 5 + 1 bàn dự phòng.
+- Cụm 2 × 2: Hành chính 4.
+
+Đồ dùng chung: tủ locker 24 ngăn dọc tường hành lang, tủ hồ sơ chung và máy in đặt cạnh cột giữa.
+
+## 5. Các điểm còn mở hoặc cần kiểm tra
+
+1. Đo lại kích thước thực tế, vị trí cột, bậu cửa sổ và cửa vào.
+2. Xác nhận hướng: mặt dài là Đông Nam, đầu hồi là Đông Bắc.
+3. Hỏi Ban quản lý tòa nhà về điểm đấu cấp/thoát nước cho pantry, quạt hút mùi, và tải WC chung cho 20 người.
+4. Kho có server: cần điện riêng, điều hòa cục bộ, khóa cửa.
+5. Đối chiếu miệng gió điều hòa, đầu báo cháy và sprinkler với vách mới.
+6. Làm rõ ý "đẩy các phòng về giữa".
+
+## 6. Lịch sử góp ý của khách (để không lặp lại)
+
+| Phương án | Nội dung | Góp ý của khách |
+|---|---|---|
+| 1 | Có phòng Phó GĐ, sảnh lễ tân, phòng họp nhỏ, 14–16 chỗ | Không cần Phó GĐ, không cần lễ tân. Nhân sự 20 người, cơ cấu như mục 3. |
+| 2 | Kế toán là phòng kín 15 m², pantry và kho ở giữa phía hành lang | Kế toán phải là không gian mở, diện tích quá lớn. Pantry, kho, phòng họp nhỏ phải cùng phía với Kế toán. "Đẩy các phòng về giữa". |
+| 3 | Kế toán mở; tiếp khách, pantry, kho là 3 phòng kín xếp dọc tường lõi | Chưa có hệ tủ, kệ trưng bày phòng GĐ. Chưa có tủ riêng cho nhân viên. Pantry đóng kín, thiếu không gian mở. Kho phải ở phía trong, sát Kế toán. Pantry + tiếp khách phải mở và liền nhau. |
+| 4 | Đã sửa theo các góp ý trên (bản hiện tại) | Khách vẫn **chưa hài lòng** với tổng thể và muốn chuyển sang làm tiếp ở nơi khác. |
+
+## 7. Gợi ý cho bước tiếp theo
+
+- Hỏi khách cụ thể chưa hài lòng ở điểm nào: bố cục tổng thể, thẩm mỹ, hay mức độ chi tiết của bản vẽ.
+- Nếu cần bản vẽ kỹ thuật, xuất ra DXF hoặc DWG (dựng lại trong AutoCAD/SketchUp theo tọa độ ở mục 4) hoặc PDF khổ A3 có khung tên.
+- Có thể làm 2–3 phương án song song để khách chọn, thay vì sửa dần một phương án.
+- Có thể làm thêm phối cảnh 3D hoặc moodboard vật liệu nếu khách cần hình dung không gian.

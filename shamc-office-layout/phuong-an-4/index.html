@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mặt bằng văn phòng SHAMC 146 m²</title>
+<meta name="claude:search" content="Mặt bằng bố trí công năng cho một căn văn phòng 146 m² tầng 12 cho khoảng 20 nhân sự, vẽ theo tỉ lệ với tường, cửa sổ, cửa đi, vách kính và bàn ghế tô màu theo từng phòng ban. Người xem đọc kích thước, bảng diện tích, số chỗ theo bộ phận và ghi chú hướng nhà. Trông như một bản vẽ kiến trúc mặt bằng nội thất (office floor plan, space planning).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0f1c,#e8ecf8);--mut:light-dark(#4a5268,#a3abc2);--zone:light-dark(#eef2ff,#141a2e);--line:light-dark(#d6dcef,#262e48);--co:#1240e0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(28px,4.4vw,44px);font-weight:700}
+h2{font-size:22px;font-weight:600;margin-bottom:12px}
+.strip{background:var(--co);color:#fff;padding:22px 16px 20px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.strip .wrap{padding:0}
+.strip p{margin:8px 0 0;opacity:.92;max-width:70ch}
+.kpis{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:14px;font-size:14px}
+.kpis b{display:block;font:600 24px "Space Grotesk",sans-serif}
+.sheet{background:#fff;border:1px solid var(--line);margin:18px 0;padding:8px}
+.sheet svg{display:block;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin:0 0 16px}
+.panel{background:var(--zone);padding:18px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.6em;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.bar{height:12px;background:var(--line)}
+.bar i{display:block;height:100%}
+.row span:last-child{text-align:end;font-variant-numeric:tabular-nums;font-weight:600}
+.seat{display:flex;gap:3px;flex-wrap:wrap}
+.seat i{width:14px;height:14px;display:block}
+.seat i.s{background:none!important;outline:2px dashed var(--mut);outline-offset:-2px}
+ul{margin:0;padding-left:1.1em}li{margin:4px 0}
+.note{font-size:13px;color:var(--mut);margin:0 0 28px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin-top:-8px;margin-bottom:18px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{display:inline-block;width:22px;height:0;border-top:4px solid #1d2333}
+.key i.g{border-top:3px double #1240e0;height:4px}
+</style>
+</head>
+<body>
+<header class="strip"><div class="wrap">
+<h1>Văn phòng SHAMC – căn 146 m², tầng 12, 127 Lò Đúc</h1>
+<p>Phương án 4 cho 20 người: Kế toán là khu mở, kho nằm ngay dưới khu Kế toán, pantry và tiếp khách nối thành một không gian mở gần cửa vào. Có tủ riêng cho từng nhân viên và hệ tủ, kệ trưng bày trong phòng Giám đốc.</p>
+<div class="kpis"><div><b>15,3 × 9,55 m</b>kích thước thông thủy (ước tính)</div><div><b>21 chỗ</b>1 GĐ + 20 nhân sự, có 1 bàn dự phòng</div><div><b>24 ngăn</b>locker + hộc tủ dưới mỗi bàn</div></div>
+</div></header>
+
+<main class="wrap">
+<div class="sheet"><svg id="plan" viewBox="-2400 -2500 20200 14000" role="img" aria-label="Mặt bằng bố trí căn 146 m² cho 20 người"></svg></div>
+<div class="key"><span><i></i>Tường xây / vách thạch cao</span><span><i class="g"></i>Vách kính cường lực</span><span>Bàn tô màu theo bộ phận; bàn viền đứt là bàn dự phòng.</span><span>Kích thước ghi bằng mm, đo tỉ lệ từ bản vẽ mặt bằng tầng 12. Cần đo lại hiện trạng trước khi thi công.</span></div>
+
+<div class="grid">
+<section class="panel"><h2>Chỗ ngồi theo bộ phận</h2><div id="seats"></div></section>
+<section class="panel"><h2>Diện tích từng khu</h2><div id="areas"></div></section>
+</div>
+
+<div class="grid">
+<section class="panel"><h2>Vì sao bố trí như vậy</h2><ul>
+<li><b>Phòng Giám đốc</b> có hệ tủ hồ sơ kết hợp kệ trưng bày cao 2,4 m chạy suốt tường đặc phía sau ghế, làm nền cho bàn Giám đốc. Bộ sofa tiếp khách đặt phía cửa sổ.</li>
+<li><b>Tủ riêng cho nhân viên</b>: mỗi bàn có một hộc tủ di động 3 ngăn (ô viền đứt dưới bàn). Ngoài ra có dãy tủ locker 24 ngăn có khóa sát tường hành lang, đủ cho 20 người và còn 4 ngăn dự phòng.</li>
+<li><b>Kho nằm phía trong</b>, ngay dưới khu Kế toán, sát tường lõi, xa cửa vào. Kế toán lấy hồ sơ gần, khách không đi ngang kho.</li>
+<li><b>Pantry và tiếp khách là một không gian mở liền nhau</b> từ kho xuống tới cửa vào, gồm quầy bếp dọc tường lõi, bàn đảo 4 ghế và bộ sofa tiếp khách gần cửa. Khách ngồi đây được mời nước ngay, không phải đi qua khu làm việc.</li>
+<li><b>Kế toán là khu mở</b>, rộng 11,6 m², ngăn với khu chung bằng tủ thấp 1,1 m có khóa. Phần giữa mặt bằng chỉ có cụm bàn: Bán tài sản + Thủ tục 8 bàn, Khai thác 6 bàn, Hành chính 4 bàn.</li>
+</ul></section>
+<section class="panel"><h2>Cần kiểm tra trước khi chốt</h2><ul>
+<li>Pantry đã nằm cạnh lõi, gần trục nước hơn. Vẫn cần Ban quản lý xác nhận điểm đấu cấp/thoát nước.</li>
+<li>Kho chứa server nên cần ổ điện riêng, điều hòa cục bộ và cửa có khóa.</li>
+<li>Hướng: lấy mặt dài có cửa sổ là <b>Đông Nam</b> (theo clip). Kích thước là đo theo tỉ lệ bản vẽ, cần đo lại hiện trạng.</li>
+<li>20 người dùng chung WC của tầng: hỏi Ban quản lý về định mức.</li>
+<li>Pantry mở cần chụp hút mùi hoặc quạt hút ra trục kỹ thuật. Đối chiếu miệng gió và đầu báo cháy với kho.</li>
+</ul></section>
+</div>
+<p class="note">Kích thước là ước tính để bố trí ý tưởng; tổng diện tích ≈ 146 m².</p>
+</main>
+
+<script>
+{
+const svg=document.getElementById('plan');
+let o='';
+const W=15300,H=9550,T=240;
+const teams={ban:['Bán tài sản','#1240e0','#c9d6ff',5],tt:['Thủ tục','#00a05a','#cdeedb',3],kt:['Khai thác tài sản','#c98a00','#ffe6a8',5],hc:['Hành chính','#e6261f','#ffd2cc',4],ke:['Kế toán','#7c3aed','#e4dbff',3]};
+const rooms=[
+{n:'Khu làm việc chung',x:4200,y:0,w:11100,h:9550,f:'#f7f8fc',c:'#8a96c4',open:1},
+{n:'P. Giám đốc',x:0,y:0,w:4200,h:4600,f:'#e6ebff',c:'#1240e0',lx:3150,ly:2150},
+{n:'Phòng họp',s:'10 chỗ',x:0,y:4600,w:4200,h:4950,f:'#fff4d6',c:'#c98a00',lx:620,ly:7050,v:1},
+{n:'Khu Kế toán',s:'mở, 3 người',x:11300,y:0,w:4000,h:2900,f:'#efe9ff',c:'#7c3aed',lx:13300,ly:2230,zone:1},
+{n:'Kho',s:'hồ sơ, server',x:12800,y:3000,w:2500,h:2200,f:'#e5e7eb',c:'#6b7280',lx:14100,ly:3700},
+{n:'Pantry + tiếp khách',s:'mở',x:12300,y:5200,w:3000,h:4350,f:'#dcf3e6',c:'#00a05a',lx:13650,ly:7180,zone:1}
+];
+const area=m=>m.open?W*H/1e6-rooms.filter(z=>!z.open).reduce((s,z)=>s+z.w*z.h/1e6,0):m.w*m.h/1e6;
+const r=(x,y,w,h,a)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" ${a}/>`;
+const t=(x,y,s,sz,a='')=>`<text x="${x}" y="${y}" font-size="${sz}" text-anchor="middle" ${a}>${s}</text>`;
+o+=`<g font-family="Inter,sans-serif" fill="#0b0f1c">`;
+rooms.forEach(m=>o+=r(m.x,m.y,m.w,m.h,`fill="${m.f}"`));
+o+=`<path fill="#1d2333" fill-rule="evenodd" d="M${-T} ${-T}H${W+T}V${H+T}H${-T}Z M0 0V${H}H${W}V0Z"/>`;
+const win=(x,y,w,h)=>{o+=r(x,y,w,h,'fill="#fff"');const hz=w>h;for(const k of[.2,.5,.8])o+=hz?`<line x1="${x}" x2="${x+w}" y1="${y+h*k}" y2="${y+h*k}" stroke="#1240e0" stroke-width="22"/>`:`<line y1="${y}" y2="${y+h}" x1="${x+w*k}" x2="${x+w*k}" stroke="#1240e0" stroke-width="22"/>`};
+[[900,3300],[5000,7400],[8900,10700],[12100,14500]].forEach(([a,b])=>win(a,-T,b-a,T));
+[[900,3700],[5300,7000]].forEach(([a,b])=>win(-T,a,T,b-a));
+o+=r(10600,H-5,1600,T+10,'fill="#fff"');
+[[7800,0],[0,7350],[7800,7350],[14900,7350],[14900,0],[0,0]].forEach(([x,y])=>o+=r(x,y,400+(x==7800?200:0),y==7350?600:400,'fill="#1d2333"'));
+const seg=(x1,y1,x2,y2,g)=>o+=g?`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#1240e0" stroke-width="70"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#fff" stroke-width="26"/>`:`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#1d2333" stroke-width="110"/>`;
+[[4200,0,4200,3300,1],[4200,4200,4200,5400,1],[4200,6300,4200,6800,1],[4200,6800,4200,H],[0,4600,4200,4600],
+[12800,3000,W,3000],[12800,3000,12800,3300],[12800,4100,12800,5200],[12800,5200,W,5200]].forEach(s=>seg(...s));
+const door=(hx,hy,a0,a1,rr=900)=>{const p=[];for(let i=0;i<=16;i++){const a=(a0+(a1-a0)*i/16)*Math.PI/180;p.push((hx+rr*Math.cos(a)).toFixed(0)+','+(hy+rr*Math.sin(a)).toFixed(0))}
+const e=p[16].split(',');o+=`<polyline points="${p.join(' ')}" fill="none" stroke="#6b7280" stroke-width="22" stroke-dasharray="60 40"/><line x1="${hx}" y1="${hy}" x2="${e[0]}" y2="${e[1]}" stroke="#1d2333" stroke-width="45"/>`};
+door(4200,4200,-90,-180);door(4200,5400,90,180);
+door(12800,4100,-90,0,800);door(10600,H,0,-90,800);door(12200,H,180,270,800);
+o+=r(11300,0,4000,2900,'fill="none" stroke="#7c3aed" stroke-width="30" stroke-dasharray="120 90"');
+o+=r(12300,5200,3000,4350,'fill="none" stroke="#00a05a" stroke-width="30" stroke-dasharray="120 90"');
+const F='stroke="#55607a" stroke-width="22"';
+const ch=(x,y)=>o+=`<circle cx="${x}" cy="${y}" r="210" fill="#fff" ${F}/>`;
+const fu=(x,y,w,h,lab,fill='#fff',dash)=>{o+=r(x,y,w,h,`fill="${fill}" ${F} ${dash?'stroke-dasharray="80 60"':''}`);if(lab)o+=t(x+w/2,y+h/2+55,lab,150,'fill="#55607a"')};
+const dk=(x,y,w,h,tm,cx,cy)=>{fu(x,y,w,h,'',tm?teams[tm][2]:'#fff',!tm);if(tm)o+=r(x+w-480,cy<y?y+40:y+h-420,400,380,'fill="none" stroke="#55607a" stroke-width="16" stroke-dasharray="40 30"');ch(cx,cy)};
+/* cluster: cols x rows(2), desks 1400x700, chairs outside; map gives team per [row][col] */
+const cluster=(x0,y0,map)=>map.forEach((row,ri)=>row.forEach((tm,ci)=>{const x=x0+ci*1400,y=y0+ri*700;dk(x,y,1400,700,tm,x+700,ri?y+1050:y-350)}));
+/* GD */
+fu(800,2500,1800,800,'Bàn GĐ');ch(1700,3700);ch(1300,2230);ch(2100,2230);fu(250,4200,3000,400,'Tủ hồ sơ + kệ trưng bày',`#f0e6d6`);
+fu(600,450,2000,550,'Sofa');fu(1100,1200,1000,450);fu(3000,600,600,700);
+/* phong hop 10 */
+fu(1500,5150,1200,3600,'');[5500,6200,6900,7600,8300].forEach(y=>{ch(1270,y);ch(2930,y)});
+o+=r(1300,9380,1600,120,'fill="#1d2333"')+t(2100,9270,'Màn hình',140,'fill="#55607a"');
+/* open clusters */
+cluster(4900,1000,[['ban','ban','ban','tt'],['ban','ban','tt','tt']]);
+cluster(4900,4100,[['kt','kt','kt'],['kt','kt','']]);
+cluster(4900,7300,[['hc','hc'],['hc','hc']]);
+o+=t(7700,3350,'Bán tài sản (5) + Thủ tục (3)',170,'fill="#1d2333" font-weight="600"');
+o+=t(7000,6250,'Khai thác tài sản (5 + 1 dự phòng)',170,'fill="#1d2333" font-weight="600"');
+o+=t(6300,6580,'Hành chính (4) – gần cửa vào',160,'fill="#1d2333" font-weight="600"');
+fu(7800,9100,2700,450,'Tủ locker cá nhân 24 ngăn','#ffe9b8');fu(8400,7400,1500,500,'Tủ hồ sơ chung');fu(10000,7350,600,550,'In');
+/* ke toan mo */
+[11550,12750,13950].forEach(x=>dk(x,700,1150,600,'ke',x+575,1650));
+fu(11300,2620,3600,300,'');o+=t(13100,2820,'tủ thấp cao 1,1 m',120,'fill="#55607a"');
+/* kho */
+fu(14500,4400,700,700,'Rack');fu(13000,4750,1400,350,'Kệ');fu(14950,3100,300,1200,'');
+/* pantry mo */
+fu(14700,5300,600,1400,'');o+=t(15000,6000,'Quầy bếp + chậu',120,'fill="#55607a" transform="rotate(-90 15000 6000)"');fu(14700,6700,600,600,'Tủ lạnh');
+fu(12900,5900,1300,550,'Bàn đảo');[[13250,5600],[13850,5600],[13250,6750],[13850,6750]].forEach(([x,y])=>o+=`<circle cx="${x}" cy="${y}" r="170" fill="#fff" ${F}/>`);
+/* tiep khach mo */
+fu(12900,9000,2000,500,'Sofa');fu(13300,8200,1200,500,'');fu(12350,8050,600,650,'');fu(14750,8100,500,650,'');
+/* labels */
+rooms.forEach(m=>{if(m.open)return;const tr=m.v?`transform="rotate(-90 ${m.lx} ${m.ly})"`:'';o+=t(m.lx,m.ly,m.n,240,`font-weight="600" font-family="Space Grotesk,sans-serif" fill="${m.c}" ${tr}`);
+const a=area(m).toFixed(1).replace('.',',')+' m²'+(m.s?' · '+m.s:'');o+=t(m.lx+(m.v?270:0),m.ly+(m.v?0:250),a,160,`fill="#4a5268" ${m.v?`transform="rotate(-90 ${m.lx+270} ${m.ly})"`:''}`)});
+const dimH=(xs,y)=>{o+=`<line x1="${xs[0]}" x2="${xs[xs.length-1]}" y1="${y}" y2="${y}" stroke="#4a5268" stroke-width="18"/>`;xs.forEach(x=>o+=`<line x1="${x-90}" y1="${y+90}" x2="${x+90}" y2="${y-90}" stroke="#4a5268" stroke-width="30"/>`);for(let i=1;i<xs.length;i++)o+=t((xs[i]+xs[i-1])/2,y-70,xs[i]-xs[i-1],170,'fill="#4a5268"')};
+const dimV=(ys,x)=>{o+=`<line y1="${ys[0]}" y2="${ys[ys.length-1]}" x1="${x}" x2="${x}" stroke="#4a5268" stroke-width="18"/>`;ys.forEach(y=>o+=`<line x1="${x-90}" y1="${y+90}" x2="${x+90}" y2="${y-90}" stroke="#4a5268" stroke-width="30"/>`);for(let i=1;i<ys.length;i++){const m=(ys[i]+ys[i-1])/2;o+=t(x-70,m,ys[i]-ys[i-1],170,`fill="#4a5268" transform="rotate(-90 ${x-70} ${m})"`)}};
+dimH([0,4200,11300,W],-700);dimH([0,W],-1200);dimH([0,4200,12300,12800,W],H+750);
+dimV([0,4600,H],-700);dimV([0,H],-1200);dimV([0,3000,5200,H],W+800);
+o+=t(W/2,-1800,'MẶT ĐÔNG NAM · cửa sổ chính, view thoáng',230,'font-weight="600" fill="#1240e0"');
+o+=t(-1800,H/2,'ĐẦU HỒI (Đông Bắc)',200,`font-weight="600" fill="#1240e0" transform="rotate(-90 -1800 ${H/2})"`);
+o+=t(W/2+1600,H+1500,'HÀNH LANG CHUNG → thang máy, WC',200,'fill="#4a5268"');
+o+=t(11400,H+400,'Cửa vào',160,'fill="#e6261f" font-weight="600"');
+o+=t(W+1450,H/2,'Lõi thang bộ / thang máy',190,`fill="#4a5268" transform="rotate(90 ${W+1450} ${H/2})"`);
+o+=`<g transform="translate(16600 -1500)"><circle r="520" fill="#fff" stroke="#1d2333" stroke-width="22"/><g transform="rotate(-135)"><path d="M0 -440 L120 0 L-120 0Z" fill="#1d2333"/><path d="M0 440 L120 0 L-120 0Z" fill="#fff" stroke="#1d2333" stroke-width="22"/><text y="-560" font-size="220" text-anchor="middle" font-weight="700" transform="rotate(135 0 -630)">B</text></g></g>`;
+o+=`</g>`;
+svg.innerHTML=o;
+const f1=v=>v.toFixed(1).replace('.',',');
+const mx=Math.max(...rooms.map(area)),tot=W*H/1e6;
+document.getElementById('areas').innerHTML=rooms.map(m=>`<div class="row"><span>${m.n}</span><span class="bar"><i style="width:${area(m)/mx*100}%;background:${m.c}"></i></span><span>${f1(area(m))}</span></div>`).join('')+`<div class="row" style="border-top:1px solid var(--line);margin-top:6px"><b>Tổng</b><span></span><span>${f1(tot)}</span></div>`;
+const seats=[['Giám đốc','#1d2333',1,0,'phòng riêng'],...Object.values(teams).map(([n,c,,k])=>[n,c,k,n=='Khai thác tài sản'?1:0])];
+document.getElementById('seats').innerHTML=seats.map(([n,c,k,sp])=>`<div class="row"><span>${n}</span><span class="seat">${Array.from({length:k},()=>`<i style="background:${c}"></i>`).join('')}${sp?'<i class="s"></i>':''}</span><span>${k}${sp?' + 1':''}</span></div>`).join('')+`<div class="row" style="border-top:1px solid var(--line);margin-top:6px"><b>Tổng</b><span></span><span>21 + 1</span></div>`;
+}
+</script>
+</body>
+</html>
