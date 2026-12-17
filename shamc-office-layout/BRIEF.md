@@ -101,3 +101,30 @@ Trong khu làm việc chung có 3 cụm bàn 1400 × 700, mỗi bàn có hộc d
 - Nếu cần bản vẽ kỹ thuật, xuất ra DXF hoặc DWG (dựng lại trong AutoCAD/SketchUp theo tọa độ ở mục 4) hoặc PDF khổ A3 có khung tên.
 - Có thể làm 2–3 phương án song song để khách chọn, thay vì sửa dần một phương án.
 - Có thể làm thêm phối cảnh 3D hoặc moodboard vật liệu nếu khách cần hình dung không gian.
+
+## 8. Cập nhật: bản vẽ của bên thi công và phương án 5
+
+**Đầu vào mới:** `input/ban-ve-thi-cong-BBC.jpg`. Đây là "Mặt bằng bố trí nội thất tầng 12" do bên thi công lập, tháng 12/2026.
+
+**Kích thước theo bản vẽ thi công:**
+- Tổng 15.140 × 10.090 (cạnh trái) / 9.960 (cạnh phải), tường 220. Thông thủy khoảng 14.700 × 9.650 / 9.520. Tường hành lang hơi xiên.
+- Cửa vào 2 cánh nằm ở tường hành lang, cách mép trong bên trái 7.850 mm, rộng khoảng 1.900.
+- Cột: một trụ ở mặt cửa sổ tại x 6.380–8.130; một cột góc phải tại x 14.190–14.700; một cột giữa phòng tại x 6.960–7.840, y 6.770–7.640 (tọa độ trong, gốc ở góc trên trái).
+- Module bàn: cụm 2 × 3 bàn 1.200 × 600, cộng 2 bàn trưởng phòng 1.400 × 700 sát tường lõi. Có 3 cụm: Tổng hợp + Kế toán, MKT + Khai thác, Bán hàng. Tổng 24 chỗ.
+
+**Khách góp ý bản của bên thi công:**
+- Giám đốc ngồi nhìn vào trong nhà (hướng Tây Nam), không hợp hướng.
+- Pantry + kho nằm ở góc trong, phải đi qua phòng Giám đốc mới vào được.
+
+**Phương án 5** (`phuong-an-5/`):
+- **Khu làm việc:** giữ nguyên module bàn của bên thi công.
+- **Phòng Giám đốc:** 4.800 × 4.900. Giám đốc nhìn ra cửa sổ, hướng Đông Nam, lưng tựa hệ tủ và kệ trưng bày. Cửa phòng nằm chéo phía trước bên phải.
+- **Phòng họp:** 4.800 × 4.650, 10 chỗ.
+- **Kho:** 2.985 × 2.000, ở góc trên giữa, cửa mở ra khu làm việc cạnh cụm Tổng hợp + Kế toán.
+- **Pantry + tiếp khách:** dải mở rộng 3.020 nối thẳng với cửa vào.
+- **Locker:** dãy 24 ngăn, đồng thời làm vách ngăn giữa khu làm việc và sảnh khách.
+
+**Còn chờ:**
+- Năm sinh của Giám đốc để chốt hướng ngồi.
+- Đo lại hiện trường, vì chuỗi kích thước bên phải trên bản vẽ thi công không khớp tổng.
+- Xác nhận tường đầu hồi có cửa sổ hay không.
