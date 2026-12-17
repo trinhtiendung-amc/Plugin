@@ -128,3 +128,20 @@ Trong khu làm việc chung có 3 cụm bàn 1400 × 700, mỗi bàn có hộc d
 - Năm sinh của Giám đốc để chốt hướng ngồi.
 - Đo lại hiện trường, vì chuỗi kích thước bên phải trên bản vẽ thi công không khớp tổng.
 - Xác nhận tường đầu hồi có cửa sổ hay không.
+
+## 9. Phương án 6 (bản mới nhất, `phuong-an-6/`)
+
+Khách góp ý phương án 5: pantry nằm ngay trước cửa phòng Giám đốc là không hợp lý. Phương án 6 làm lại phân khu, lấy cửa vào và hàng cột làm trục chia hai nửa.
+
+**Nửa trái (phía đầu hồi), xếp từ trong ra ngoài:**
+- Phòng Giám đốc 5.300 × 4.300 ở góc trên trái, góc chéo và xa cửa vào nhất. Giám đốc nhìn hướng Đông Nam, lưng tựa hệ tủ và kệ trưng bày. Cửa phòng nằm chéo phía trước bên phải.
+- Kho 2.100 × 2.680 ở góc trong cùng, cửa mở vào khu Kế toán.
+- Khu Kế toán mở 3.130 × 2.680, ngăn với pantry bằng tủ thấp 1,1 m.
+- Pantry + tiếp khách là dải mở sát tường hành lang, cạnh cửa vào, cách cửa phòng Giám đốc khoảng 6 m và khuất sau khu Kế toán.
+
+**Nửa phải (phía lõi):**
+- Hai hàng cụm bàn 1.200 × 600 dưới dãy cửa sổ: Bán tài sản 5 + Thủ tục 3; Hành chính 4 + Khai thác tài sản 5 + 1 bàn dự phòng.
+- Locker 24 ngăn và tủ hồ sơ chung dọc tường lõi.
+- Phòng họp 4.800 × 3.520, 10 chỗ, ngay bên phải cửa vào.
+
+**Đường đi của khách:** cửa vào → tiếp khách; hoặc cửa vào → phòng họp; hoặc lối riêng rộng khoảng 1,4 m dọc tường Kế toán và phòng Giám đốc → cửa phòng Giám đốc.
