@@ -145,3 +145,28 @@ Khách góp ý phương án 5: pantry nằm ngay trước cửa phòng Giám đ�
 - Phòng họp 4.800 × 3.520, 10 chỗ, ngay bên phải cửa vào.
 
 **Đường đi của khách:** cửa vào → tiếp khách; hoặc cửa vào → phòng họp; hoặc lối riêng rộng khoảng 1,4 m dọc tường Kế toán và phòng Giám đốc → cửa phòng Giám đốc.
+
+## 10. PHƯƠNG ÁN CHỐT (`phuong-an-chot/`)
+
+**Thông tin mới từ khách:**
+- Giám đốc nữ, sinh 12/12/1988, năm âm lịch Mậu Thìn, mệnh Đại Lâm Mộc, cung Chấn, Đông tứ mệnh.
+  - Hướng tốt: Nam (Sinh Khí), Đông Nam (Diên Niên), Bắc (Thiên Y), Đông (Phục Vị).
+  - Hướng xấu: Tây Nam, Tây Bắc, Đông Bắc, Tây.
+- Pantry khô, không dùng nước.
+- Cửa vào giữ nguyên.
+
+**Bố trí** (tọa độ trong, mm):
+- **Phòng Giám đốc** 10000–14700 × 0–4100. Phòng nằm ở cung Nam (Sinh Khí). Giám đốc nhìn hướng Đông Nam (Diên Niên), lưng tựa tủ kịch trần 3200. Cửa phòng ở y 600–1500 trên vách x 9950, nằm chéo phía trước bên trái Giám đốc.
+- **Trục chính** x 8800–9900, đi thẳng từ cửa vào tới cửa phòng Giám đốc, dài khoảng 9 m.
+- **Kế toán mở** 10000–12800 × 4200–7000. Ngăn với khu tiếp khách bằng vách kính mờ cao 1500.
+- **Kho** 12900–14700 × 4200–7000, cửa mở vào khu Kế toán.
+- **Tiếp khách + pantry khô** 10000–14700 × 7100–tường hành lang. Quầy cà phê, lò vi sóng và tủ lạnh dọc tường lõi.
+- **Phòng họp** 0–4800 × 6000–tường hành lang. Bàn 3000 × 1200, 10 ghế.
+- **Locker 24 ngăn** tại x 4900–5350, y 5900–8600.
+- **3 dãy bàn** (bàn 1200 × 600) xếp vuông góc với mặt kính, mỗi dãy rộng 1200, khe giữa các dãy 1800:
+  - Dãy 1, x 800–2000: Khai thác tài sản 5 + 1 bàn dự phòng.
+  - Dãy 2, x 3800–5000: Bán tài sản 5 + 1 bàn dự phòng.
+  - Dãy 3, x 6800–8000: Thủ tục 3 + Hành chính 4. Hành chính ngồi dọc trục chính để đón khách.
+- **Cột giữa** được ốp làm mảng logo đón khách.
+
+**Nguồn:** phương án do 3 trợ lý AI làm song song: một trợ lý phản biện phương án 6 (12 lỗi), một trợ lý phong thủy (kết quả cung Khôn sai công thức, đã sửa lại thành cung Chấn), một trợ lý kiến trúc dựng phương án A và B, kiểm tra va chạm bằng script, chọn phương án A.
